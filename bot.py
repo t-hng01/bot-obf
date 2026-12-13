@@ -236,4 +236,5 @@ async def setobf(ctx: commands.Context):
 
 if __name__ == "__main__":
     threading.Thread(target=run_flask, daemon=True).start()
-    bot.run(os.environ["DISCORD_TOKEN"])
+    bot.run(os.getenv("DISCORD_TOKEN"))
+    
